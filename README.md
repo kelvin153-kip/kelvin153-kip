@@ -73,15 +73,6 @@ Tech Stack
 
 ---
 
-GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kelvin153-kip&show_icons=true&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kelvin153-kip&layout=compact&hide_border=true" />
-</p>
-
----
-
 Let's Connect
 
 Open to internships, collaborations, and conversations about data. Reach me at **kipkoechkelvin153@gmail.com**.
