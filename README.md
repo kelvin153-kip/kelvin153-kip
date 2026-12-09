@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Kelvin 👋</h1>
+<h1 align="center">Hi, I'm Kelvin </h1>
 <h3 align="center">Data Science and Analytics Student @ JKUAT | Nairobi, Kenya 🇰🇪</h3>
 
 <p align="center">
@@ -12,52 +12,52 @@
 
 ---
 
-## 🎓 About Me
+ About Me
 
-- 🎓 Studying **Data Science and Analytics** at **Jomo Kenyatta University of Agriculture and Technology (JKUAT)**
-- 🏢 Completed an **internal industrial attachment**; external attachment coming up
-- 🔭 Currently working on: **Predicting English Premier League (EPL) match outcomes using machine learning** (Project in Data Science I)
-- 🌱 Currently learning: **Data Mining & Warehousing, Recommender Systems, Sentiment Analysis, IoT, Multivariate Methods**
-- 💬 Ask me about: **machine learning, regression, time series, databases (SQL & NoSQL), data visualization**
+- Studying **Data Science and Analytics** at **Jomo Kenyatta University of Agriculture and Technology (JKUAT)**
+- Completed an **internal industrial attachment**; external attachment coming up
+- Currently working on: **Predicting English Premier League (EPL) match outcomes using machine learning** (Project in Data Science I)
+- Currently learning: **Data Mining & Warehousing, Recommender Systems, Sentiment Analysis, IoT, Multivariate Methods**
+- Ask me about: **machine learning, regression, time series, databases (SQL & NoSQL), data visualization**
 
 ---
 
-## 🧠 What I've Learned at JKUAT
+ What I've Learned at JKUAT
 
-### 📐 Mathematics and Statistics Foundation
+Mathematics and Statistics Foundation
 Calculus for Data Science I, II and  III · Algebra for Data Science · Sets and Logic · Numerical Methods · Probability and Statistics I, II and III · Theory of Estimation · Tests of Hypothesis · Regression Modelling · Design and Analysis of Experiments · Stochastic Processes · Time Series Analysis · Operations Research
 
-### 🤖 Machine Learning and AI
+Machine Learning and AI
 Machine Learning I and II · Artificial Intelligence · Simulation and Modeling
 
-### 📊 Data Analytics and Visualization
+Data Analytics and Visualization
 Data Visualization, Analytics and Reporting · Computer Programming for Data Science I and II · Fundamentals of Computers and Data Science
 
-### 🗄️ Databases
+Databases
 Introduction to Database Management Systems · Database Programming and Administration · NoSQL Databases
 
-### 💻 Software Development
+Software Development
 Object-Oriented Programming I & II · Data Structures and Algorithms · Software Engineering · Web Application Development I · Web Design and Development II · Mobile Application Development · Mobile and Wireless Computing Technologies
 
-### ☁️ Systems, Networks and Security
+Systems, Networks and Security
 Computer Networks · Network Systems Design and Administration · Modern Operating Systems · Cloud Services and Technologies · Information Systems Security and Cryptography · Information Systems Forensics and Audit
 
-### 🧭 Research, Management and Professional Skills
+Research, Management and Professional Skills
 Research Methodology for Data Science · Project Management for Data Science · Communication and Information Literacy · Development Studies and Social Ethics
 
 ---
 
-## 📈 Learning Roadmap
+Learning Roadmap
 
 | Status | Units |
 |--------|-------|
-| ✅ **Completed** | Foundations in math, statistics, programming, databases, ML I and II, time series, regression, experimental design, cloud, security, research methods |
-| 🔄 **In progress (current semester)** | Data Mining and Warehousing · Social Information and Sentiment Analysis · Internet of Things · Recommender Systems · Project in Data Science I · Legal, Ethical and Policy Issues in Data Science · Entrepreneurship Skills · Multivariate Methods |
-| 🔜 **Next semester** | Information Retrieval · Advanced Data Analytics Using Spreadsheets · GIS and Geospatial Data Analysis · Analysis of Large Datasets · R Programming · AI Programming with Deep Learning · Seminar in Data Science · External Industrial Attachment |
+| **Completed** | Foundations in math, statistics, programming, databases, ML I and II, time series, regression, experimental design, cloud, security, research methods |
+| **In progress (current semester)** | Data Mining and Warehousing · Social Information and Sentiment Analysis · Internet of Things · Recommender Systems · Project in Data Science I · Legal, Ethical and Policy Issues in Data Science · Entrepreneurship Skills · Multivariate Methods |
+| **Next semester** | Information Retrieval · Advanced Data Analytics Using Spreadsheets · GIS and Geospatial Data Analysis · Analysis of Large Datasets · R Programming · AI Programming with Deep Learning · Seminar in Data Science · External Industrial Attachment |
 
 ---
 
-## 🛠️ Tech Stack
+Tech Stack
 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -73,7 +73,7 @@ Research Methodology for Data Science · Project Management for Data Science · 
 
 ---
 
-## 📊 GitHub Stats
+GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=kelvin153-kip&show_icons=true&hide_border=true" />
@@ -82,6 +82,6 @@ Research Methodology for Data Science · Project Management for Data Science · 
 
 ---
 
-## 📫 Let's Connect
+Let's Connect
 
 Open to internships, collaborations, and conversations about data. Reach me at **kipkoechkelvin153@gmail.com**.
